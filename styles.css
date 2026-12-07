@@ -1,0 +1,125 @@
+/* =========================================
+   SISTEMA VISUAL - VARIABLES GLOBALES
+========================================= */
+
+:root {
+
+    /* COLORES - TEMA DIURNO */
+
+    --bg: #FBF3EC;
+    --surface: #FFFAF6;
+    --tint: #F2E6E9;
+
+    --text: #27192C;
+    --muted: #604D61;
+    --line: #DECBD4;
+
+    --control: #9B7C94;
+    --accent: #922055;
+    --mint: #165E59;
+
+    --action-bg: #922055;
+    --action-text: #FFF9F5;
+
+    --focus: #6D1769;
+    --invalid: #A32044;
+
+
+    /* TIPOGRAFÍA */
+
+    --font-heading: 'Barlow Condensed', sans-serif;
+    --font-body: system-ui, sans-serif;
+    --font-highlight: Georgia, serif;
+
+
+    /* TAMAÑOS */
+
+    --font-size-base: 16px;
+
+
+    /* COMPONENTES */
+
+    --border-radius: 12px;
+
+}
+
+
+/* =========================================
+   TEMA OSCURO
+========================================= */
+
+.dark {
+
+    --bg: #150F20;
+    --surface: #21172C;
+    --tint: #1C1427;
+
+    --text: #FFF2EA;
+    --muted: #D5C4D5;
+    --line: #45334D;
+
+    --control: #917C97;
+    --accent: #FFABD0;
+    --mint: #8AECE3;
+
+    --action-bg: #FFABD0;
+    --action-text: #311629;
+
+    --focus: #8AECE3;
+    --invalid: #FF9BA7;
+
+}
+
+/* =========================================
+   ESTILOS GENERALES
+========================================= */
+
+body {
+    background-color: var(--bg);
+    color: var(--text);
+
+    font-family: var(--font-body);
+    font-size: var(--font-size-base);
+
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+
+/* TÍTULOS */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    font-weight: 700;
+}
+
+
+/* TEXTO DESTACADO */
+
+.highlight {
+    font-family: var(--font-highlight);
+    font-style: italic;
+}
+
+
+/* PÁRRAFOS */
+
+p {
+    color: var(--muted);
+}
+
+
+/* BOTÓN PRINCIPAL */
+
+.btn-primary {
+    background-color: var(--action-bg);
+    color: var(--action-text);
+    border: none;
+    cursor: pointer;
+}
+
+
+/* ENLACES */
+
+a {
+    color: var(--accent);
+}
