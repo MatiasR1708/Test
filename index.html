@@ -1,5 +1,6 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -18,21 +19,297 @@
     <!-- CSS personalizado -->
     <link rel="stylesheet" href="./styles.css">
 </head>
-<body class="">
-    <header class="flex flex-column">
-        <nav>
-            <ul>
-                <li>Inicio</li>
-                <li>Servicios</li>
-                <li>Contacto</li>
-            </ul>
-        </nav>
+
+<body class="bg-[var(--bg)] text-[var(--text)]">
+
+    <!-- HEADER -->
+    <header>
+
+        <!-- Aquí colocas la navegación común -->
+
     </header>
+
+
     <main>
-        <h1 class="text-4xl font-bold text-blue-800">Experiencias digitales con alma de costa</h1>
-        <p>iseñamos marcas, sitios web y recorridos de reserva para restaurantes, clubes de playa, hoteles y eventos</p>
-        
+
+        <!-- =========================
+             1. PORTADA / HERO
+        ========================== -->
+
+        <section class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center p-6 md:p-12">
+
+            <!-- Contenido -->
+            <div>
+
+                <p>DISEÑO Y TECNOLOGÍA PARA NEGOCIOS COSTEROS</p>
+
+                <h1>
+                    Experiencias digitales
+                    <span>con alma de costa</span>
+                </h1>
+
+                <p>
+                    Diseñamos marcas, sitios web y recorridos de reserva
+                    para restaurantes, clubes de playa, hoteles y eventos.
+                </p>
+
+                <!-- Acciones -->
+                <div class="flex flex-wrap gap-4">
+
+                    <a href="./contacto.html#formulario">
+                        Hablemos de tu proyecto
+                    </a>
+
+                    <a href="#proyectos">
+                        Ver proyectos
+                    </a>
+
+                </div>
+
+            </div>
+
+            <!-- Imagen -->
+            <div>
+
+                <img
+                    src="/assets/img/images.jpeg"
+                    alt="Paisaje costero de Miami al atardecer"
+                    
+                    class="w-auto h-auto"
+                >
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             2. QUÉ HACEMOS
+        ========================== -->
+
+        <section id="servicios" class="p-6 md:p-12">
+
+            <h2>Qué hacemos</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                <article>
+                    <h3>Branding e identidad</h3>
+                    <p>
+                        Identidad visual y tono para que tu marca
+                        se reconozca en la calle y en pantalla.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Experiencias web</h3>
+                    <p>
+                        Sitios para consultar una carta, conocer un hotel
+                        o elegir qué hacer el fin de semana.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Sistemas de reservas</h3>
+                    <p>
+                        Flujos para encontrar fechas, elegir cupos
+                        y pedir una mesa o una habitación.
+                    </p>
+                </article>
+
+                <article>
+                    <h3>Campañas y crecimiento</h3>
+                    <p>
+                        Piezas de lanzamiento para presentar una
+                        temporada, un evento o una apertura.
+                    </p>
+                </article>
+
+            </div>
+
+            <a href="./servicios.html">
+                Ver los servicios
+            </a>
+
+        </section>
+
+
+        <!-- =========================
+             3. DE LA CALLE A LA PANTALLA
+        ========================== -->
+
+        <section class="p-6 md:p-12">
+
+            <h2>De la calle a la pantalla</h2>
+
+            <p>
+                Tomamos el ritmo, los colores y la forma de atender
+                de cada lugar y los llevamos a su identidad, su web
+                y sus reservas.
+            </p>
+
+            <p>
+                Una carta en el celular, una página para elegir
+                habitación o una entrada para un festival son parte
+                de la misma visita. Diseñamos esas piezas para que
+                la gente sepa qué hacer en cada paso.
+            </p>
+
+            <h3>Métricas de demostración</h3>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+
+                <article>
+                    <strong>12</strong>
+                    <p>Proyectos de concepto</p>
+                </article>
+
+                <article>
+                    <strong>8</strong>
+                    <p>Marcas en el portafolio</p>
+                </article>
+
+                <article>
+                    <strong>72 %</strong>
+                    <p>Consultas desde móvil</p>
+                </article>
+
+                <article>
+                    <strong>2</strong>
+                    <p>Pasos menos para reservar</p>
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             4. PROYECTOS Y TESTIMONIOS
+        ========================== -->
+
+        <section id="proyectos" class="p-6 md:p-12">
+
+            <h2>Proyectos y testimonios</h2>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+
+                <article>
+                    <div aria-hidden="true">
+                        OCEAN CLUB
+                    </div>
+
+                    <h3>Ocean Club</h3>
+
+                    <p>
+                        Identidad, web y reservas para un club de playa.
+                    </p>
+                </article>
+
+                <article>
+                    <div aria-hidden="true">
+                        BAHÍA BISTRO
+                    </div>
+
+                    <h3>Bahía Bistro</h3>
+
+                    <p>
+                        Identidad y carta digital para un restaurante
+                        frente al mar.
+                    </p>
+                </article>
+
+                <article>
+                    <div aria-hidden="true">
+                        COAST FEST
+                    </div>
+
+                    <h3>Coast Fest</h3>
+
+                    <p>
+                        Campaña, cartelera y entradas para un festival.
+                    </p>
+                </article>
+
+            </div>
+
+
+            <h3>Testimonios de ejemplo</h3>
+
+            <p>
+                Las personas y citas presentadas son ficticias
+                y se utilizan únicamente con fines demostrativos.
+            </p>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                <article>
+
+                    <blockquote>
+                        Ahora el equipo comparte el enlace de la carta
+                        y deja de mandar un PDF cada vez que cambia un plato.
+                    </blockquote>
+
+                    <p>Julián · Bahía Bistro</p>
+
+                </article>
+
+                <article>
+
+                    <blockquote>
+                        Quien llega desde el celular puede ver el horario
+                        y pedir una mesa en la misma pantalla.
+                    </blockquote>
+
+                    <p>Marina · Ocean Club</p>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================
+             5. CIERRE
+        ========================== -->
+
+        <section class="p-6 md:p-12 text-center">
+
+            <h2>
+                ¿Listo para llevar tu negocio al siguiente nivel?
+            </h2>
+
+            <a href="./contacto.html">
+                Ir a contacto
+            </a>
+
+        </section>
+
     </main>
-    <footer></footer>
+
+
+    <!-- FOOTER -->
+    <footer class="p-6">
+
+        <p>ViceWave Studio</p>
+
+        <p>
+            Estudio ficticio. Proyecto realizado con fines demostrativos.
+        </p>
+
+        <nav aria-label="Navegación del pie de página">
+
+            <a href="./index.html">Inicio</a>
+
+            <a href="./servicios.html">Servicios</a>
+
+            <a href="./contacto.html">Contacto</a>
+
+        </nav>
+
+    </footer>
+
 </body>
+</html>
 </html>

@@ -311,3 +311,9 @@ Y utilizarás Tailwind para construir los componentes de tu interfaz.
 **Una recomendación adicional:** como estás usando Tailwind 4 mediante CDN, puedes mantener las variables CSS tradicionales como las acabamos de definir. No necesitas configurar `tailwind.config.js`.
 
 Con esto ya tienes una base organizada para comenzar a construir tu interfaz respetando todas las especificaciones del sistema visual.
+
+
+
+
+Prompt:
+Dame la estructura inicial del html de este proyecto, revisa bien el archivo para cumplir con cada requerimiento. (ADJUNTE EL ARCHIVO DE LA PRUEBA )
